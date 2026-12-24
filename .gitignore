@@ -1,0 +1,28 @@
+# Build
+build/
+build-*/
+cmake-build-*/
+Debug/
+Release/
+
+# Qt Creator
+.qtcreator/
+*.pro.user*
+*.creator.user*
+CMakeLists.txt.user*
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+
+# Compilation files
+*.o
+*.obj
+*.exe
+*.pdb
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
